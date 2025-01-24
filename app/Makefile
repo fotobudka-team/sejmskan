@@ -5,5 +5,8 @@ lint:
 build:
 	docker compose build
 
-start:
+start_docker:
 	docker compose up
+
+start_web:
+	PYTHONPATH=. venv/bin/python3.11 src/app.py
